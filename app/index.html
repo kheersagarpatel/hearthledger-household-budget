@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HearthLedger — Household Cashflow &amp; Envelope Planner</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">HL</div>
+        <div>
+          <div class="brand-name">HearthLedger</div>
+          <div class="brand-sub">Household Budget</div>
+        </div>
+      </div>
+
+      <nav class="nav" id="main-nav">
+        <a href="#overview" class="nav-link active" data-route="overview">Overview</a>
+        <a href="#envelopes" class="nav-link" data-route="envelopes">Envelopes</a>
+        <a href="#transactions" class="nav-link" data-route="transactions">Transactions</a>
+        <a href="#bills" class="nav-link" data-route="bills">Bills &amp; Recurring</a>
+        <a href="#goals" class="nav-link" data-route="goals">Savings Goals</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="period-pill">November 2026</div>
+        <button type="button" class="btn btn-ghost btn-sm" id="export-csv-btn">Export CSV</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="reset-demo-btn">Reset Demo Data</button>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <div>
+          <h1 class="page-title" id="page-title">Household Overview</h1>
+          <p class="page-subtitle" id="page-subtitle">Monthly cashflow, 50/30/20 allocation, and safe-to-spend balance</p>
+        </div>
+        <div class="topbar-actions">
+          <button type="button" class="btn btn-primary" id="quick-add-toggle">+ Log Transaction</button>
+        </div>
+      </header>
+
+      <main class="content" id="app-content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
