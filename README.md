@@ -12,3 +12,4 @@ A fast, zero-dependency household budget & cashflow planner built for [make.fun]
 - **Transactions Ledger**: Searchable, filterable ledger with quick-add, removal, and CSV export.
 - **Bills & Recurring**: Due-date checklist with auto-pay badges and one-click Mark Paid.
 - **Savings Goals**: Emergency fund, family trip, and home maintenance tracking with one-click contributions.
+- **Responsive & Accessible**: Clean desktop sidebar and mobile navigation with keyboard focus indicators.
